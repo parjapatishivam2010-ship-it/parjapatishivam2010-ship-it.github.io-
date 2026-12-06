@@ -1,196 +1,194 @@
-<!DOCTYPE html>
-<html lang="hi">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Shivam Prajapati की personal portfolio और digital services directory। पढ़ाई, कंप्यूटर और सरकारी सेवाओं के उपयोगी आधिकारिक लिंक।">
-<meta name="theme-color" content="#080812">
-<title>Shivam Prajapati | Portfolio & Digital Seva</title>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
-:root{--bg:#070710;--panel:rgba(255,255,255,.055);--line:rgba(255,255,255,.12);--txt:#f7f7ff;--muted:#aaaabd;--purple:#9b7cff;--cyan:#45dcff;--green:#6af0aa}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{font-family:Inter,Arial,sans-serif;background:var(--bg);color:var(--txt);overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;z-index:-2;background:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(#000,transparent 95%)}
-#particles{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
-.dot{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;opacity:.35;animation:float linear infinite}
-@keyframes float{from{transform:translateY(105vh) translateX(0)}to{transform:translateY(-10vh) translateX(70px)}}
-a{color:inherit;text-decoration:none}
-.wrap{width:min(1120px,92%);margin:auto}
-nav{position:fixed;top:12px;left:50%;transform:translateX(-50%);width:min(1120px,94%);z-index:50;background:rgba(10,10,20,.82);backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:18px;padding:13px 18px;box-shadow:0 12px 40px #0008}
-.navrow{display:flex;align-items:center;justify-content:space-between;gap:15px}
-.logo{font:700 20px 'Space Grotesk';white-space:nowrap}.logo b{color:var(--purple)}
-.links{display:flex;gap:18px;align-items:center;font-size:13px;color:#d0cfe0}.links a:hover{color:var(--cyan)}
-.menu{display:none;background:none;border:1px solid var(--line);color:white;padding:8px 11px;border-radius:9px}
-.hero{min-height:100vh;display:flex;align-items:center;padding:125px 0 70px}
-.heroGrid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:55px}
-.pill{display:inline-flex;align-items:center;gap:9px;padding:9px 14px;border:1px solid var(--line);border-radius:99px;background:var(--panel);color:#d8d1ff;font-size:12px;margin-bottom:22px}
-.pulse{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 14px var(--green)}
-h1{font:700 clamp(43px,7vw,82px)/.98 'Space Grotesk';letter-spacing:-3px}
-.gradient{background:linear-gradient(90deg,#fff,#b9a8ff 48%,var(--cyan));background-clip:text;color:transparent}
-.typing{font-size:clamp(20px,3vw,29px);margin-top:20px;color:#ddd;min-height:38px}.typing span{color:var(--cyan)}
-.lead{color:var(--muted);font-size:15px;line-height:1.85;max-width:610px;margin:17px 0 26px}
-.actions{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border:1px solid var(--line);border-radius:12px;font-weight:700;font-size:13px;transition:.25s;background:var(--panel)}
-.btn.primary{background:linear-gradient(135deg,#9b7cff,#6244e9);border:0;box-shadow:0 9px 30px #7655ff44}
-.btn:hover{transform:translateY(-3px);box-shadow:0 12px 28px #0008}
-.profile{display:flex;justify-content:center;position:relative;isolation:isolate}
-.profile:before{content:"";position:absolute;width:310px;height:310px;border-radius:50%;background:var(--purple);filter:blur(100px);opacity:.22;z-index:-1}
-.orbit{position:absolute;width:min(390px,90vw);aspect-ratio:1;border:1px solid #9b7cff55;border-radius:50%;animation:spin 18s linear infinite}
-.orbit:after{content:"";position:absolute;width:10px;height:10px;top:12px;left:50%;border-radius:50%;background:var(--cyan);box-shadow:0 0 18px var(--cyan)}
-@keyframes spin{to{transform:rotate(360deg)}}
-.photo{width:min(330px,72vw);height:min(430px,94vw);object-fit:cover;object-position:center 25%;border-radius:170px 170px 30px 30px;border:2px solid #b9a8ff88;box-shadow:0 0 0 9px #ffffff08,0 25px 80px #000b;z-index:1}
-section{padding:82px 0}
-.kicker{font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:800;color:var(--cyan)}
-h2{font:700 clamp(30px,5vw,43px) 'Space Grotesk';letter-spacing:-1.4px;margin:7px 0 28px}
-.aboutGrid,.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.card,.info{position:relative;overflow:hidden;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:23px;backdrop-filter:blur(14px);transition:.3s}
-.card:before{content:"";position:absolute;inset:-70px;background:radial-gradient(circle,#9b7cff22,transparent 48%);opacity:0;transition:.3s;pointer-events:none}
-.card:hover,.info:hover{transform:translateY(-5px);border-color:#9b7cff88}
-.card:hover:before{opacity:1}
-.card>*{position:relative}
-.card h3,.info h3{font-size:17px}.card p,.info p{color:var(--muted);font-size:13px;line-height:1.75;margin-top:8px}
-.info p{font-size:14px}
-.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
-.stat{padding:10px 13px;border:1px solid var(--line);border-radius:12px;color:#d8d6e6;font-size:12px;background:#ffffff08}
-.search{width:100%;padding:15px 16px;margin:0 0 20px;border:1px solid var(--line);border-radius:13px;background:#ffffff0b;color:white;font-size:15px;outline:none}
-.search:focus{border-color:var(--purple);box-shadow:0 0 0 3px #9b7cff22}
-.category{margin:20px 0;padding:20px;border:1px solid var(--line);border-radius:20px;background:var(--panel);backdrop-filter:blur(12px)}
-.category h3{font:600 20px 'Space Grotesk';margin-bottom:15px}
-.services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.service{display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:9px;text-align:center;min-height:130px;padding:14px 11px;background:#ffffff08;border:1px solid var(--line);border-radius:14px;transition:.25s}
-.service:hover{transform:translateY(-4px);border-color:#45dcff88;background:#45dcff0c}
-.emoji{font-size:25px}.service strong{font-size:13px;line-height:1.4}
-.service a{width:100%;padding:9px 6px;border-radius:8px;background:linear-gradient(135deg,#8063e9,#4b91d8);font-size:12px;font-weight:700}
-.note{margin-top:18px;padding:15px;border:1px solid #e8b64d55;background:#e8b64d0c;border-radius:12px;color:#e5d9b8;font-size:12px;line-height:1.8}
-.adbox{margin:24px 0;padding:18px;border:1px dashed #ffffff35;border-radius:14px;text-align:center;color:#77778b;font-size:12px;min-height:74px}
-.socials{display:flex;gap:12px;flex-wrap:wrap}
-.social{padding:15px 20px;border:1px solid var(--line);border-radius:13px;background:var(--panel);font-weight:700;transition:.25s}
-.social:hover{border-color:var(--purple);transform:translateY(-3px)}
-footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:#858597;font-size:12px;line-height:1.8}
-.reveal{opacity:0;transform:translateY(24px);transition:.7s}.reveal.show{opacity:1;transform:none}
-.hidden{display:none!important}
-@media(max-width:760px){
- .heroGrid{grid-template-columns:1fr;gap:45px}.profile{order:-1;margin-top:28px}
- .photo{height:390px}.orbit{width:340px}
- .links{display:none;position:absolute;top:58px;left:0;right:0;padding:16px;background:#11111e;border:1px solid var(--line);border-radius:13px;flex-direction:column;align-items:flex-start}
- .links.open{display:flex}.menu{display:block}
- .services{grid-template-columns:repeat(2,minmax(0,1fr))}
- .aboutGrid,.grid{grid-template-columns:1fr}
- section{padding:65px 0}h1{letter-spacing:-2px}
+
+#cyber-cafe {
+  font-family: Arial, sans-serif;
+  padding: 20px 12px;
+  background: #050914;
+  color: #eaf4ff;
+  overflow: hidden;
 }
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
-</style>
-</head>
-<body>
-<div id="particles"></div>
-<nav><div class="navrow">
-<a class="logo" href="#home">SHIVAM<b>.</b></a>
-<button class="menu" id="menuBtn" aria-label="Menu">☰</button>
-<div class="links" id="navLinks"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#digital-seva">Digital Seva</a><a href="#social">Social</a></div>
-</div></nav>
 
-<header class="hero" id="home"><div class="wrap heroGrid">
-<div>
-<div class="pill"><i class="pulse"></i> Learning • Creating • Growing</div>
-<h1>PARJAPATI<br><span class="gradient">SHIVAM</span></h1>
-<div class="typing">I'm a <span id="typing"></span></div>
-<p class="lead">नमस्ते! यह मेरी personal website है। यहाँ आप मेरे बारे में जान सकते हैं और पढ़ाई, सरकारी सेवाओं तथा जरूरी ऑनलाइन पोर्टल के आधिकारिक लिंक पा सकते हैं।</p>
-<div class="actions"><a class="btn primary" href="#about">मेरे बारे में ↓</a><a class="btn" href="#digital-seva">Digital Seva ↗</a></div>
-</div>
-<div class="profile"><div class="orbit"></div><img class="photo" src="photo.jpg" alt="Shivam Prajapati की प्रोफाइल फोटो"></div>
-</div></header>
+#cyber-cafe * {
+  box-sizing: border-box;
+}
 
-<section id="about"><div class="wrap reveal">
-<div class="kicker">01 / About</div><h2>मेरे बारे में</h2>
-<div class="aboutGrid">
-<div class="info"><h3>My Story</h3><p>मैं शिवम प्रजापति हूँ। मुझे कंप्यूटर, टेक्नोलॉजी और नई डिजिटल स्किल सीखने में रुचि है। यह वेबसाइट मेरी सीखने की यात्रा और उपयोगी ऑनलाइन संसाधनों को साझा करने के लिए बनाई गई है।</p><div class="stats"><span class="stat">💻 Computer Learning</span><span class="stat">📚 Student</span><span class="stat">🚀 Future Creator</span></div></div>
-<div class="info"><h3>Quick Profile</h3><p><b>नाम:</b> शिवम प्रजापति<br><b>रुचि:</b> कंप्यूटर और टेक्नोलॉजी<br><b>वेबसाइट:</b> Personal Portfolio + Digital Seva Directory</p></div>
-</div></div></section>
+#cyber-cafe .hero {
+  background: linear-gradient(135deg,#020617,#082c58,#075985);
+  background-size: 200% 200%;
+  animation: heroFlow 7s ease infinite;
+  color: white;
+  padding: 35px 15px;
+  text-align: center;
+  border: 1px solid #168cff66;
+  border-radius: 18px;
+  box-shadow: 0 0 25px #007bff30;
+}
 
-<section id="skills"><div class="wrap reveal"><div class="kicker">02 / Skills</div><h2>मेरी रुचियाँ</h2>
-<div class="grid">
-<div class="card"><h3>💻 Computer Skills</h3><p>कंप्यूटर एप्लिकेशन और डिजिटल टूल्स सीखना।</p></div>
-<div class="card"><h3>🌐 Web Development</h3><p>HTML, CSS और JavaScript से वेबसाइट बनाना और बेहतर करना।</p></div>
-<div class="card"><h3>📖 Learning</h3><p>पढ़ाई के साथ नई जानकारी और उपयोगी स्किल सीखना।</p></div>
-<div class="card"><h3>🎨 Creativity</h3><p>नए डिजिटल आइडिया और क्रिएटिव प्रोजेक्ट पर काम करना।</p></div>
-</div></div></section>
+#cyber-cafe .hero h2 {
+  font-size: 27px;
+  margin: 0 0 12px;
+  text-shadow: 0 0 15px #00aaff;
+  animation: titleGlow 2s infinite alternate;
+}
 
-<section id="digital-seva"><div class="wrap reveal">
-<div class="kicker">03 / Online Resources</div><h2>🌐 SHIVAM DIGITAL SEVA</h2>
-<p class="lead">बिहार और भारत की जरूरी ऑनलाइन सेवाओं के आधिकारिक पोर्टल एक जगह। किसी भी आवेदन से पहले पोर्टल पर नियम और फीस जाँचें।</p>
-<input class="search" id="serviceSearch" type="search" placeholder="🔍 सेवा खोजें — जैसे Aadhaar, RTPS, Result...">
-<div id="serviceList">
-<div class="category"><h3>🏛️ Bihar RTPS & Certificates</h3><div class="services">
-<div class="service"><span class="emoji">📄</span><strong>जाति प्रमाण पत्र</strong><a href="https://serviceonline.bihar.gov.in/" target="_blank" rel="noopener">Official Portal ↗</a></div>
-<div class="service"><span class="emoji">💰</span><strong>आय प्रमाण पत्र</strong><a href="https://serviceonline.bihar.gov.in/" target="_blank" rel="noopener">Official Portal ↗</a></div>
-<div class="service"><span class="emoji">🏠</span><strong>निवास प्रमाण पत्र</strong><a href="https://serviceonline.bihar.gov.in/" target="_blank" rel="noopener">Official Portal ↗</a></div>
-<div class="service"><span class="emoji">📋</span><strong>EWS Certificate</strong><a href="https://serviceonline.bihar.gov.in/" target="_blank" rel="noopener">Official Portal ↗</a></div>
-<div class="service"><span class="emoji">📑</span><strong>Application Status</strong><a href="https://serviceonline.bihar.gov.in/" target="_blank" rel="noopener">Check ↗</a></div>
-<div class="service"><span class="emoji">🏢</span><strong>Bihar RTPS</strong><a href="https://rtps.bihar.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-</div></div>
-<div class="category"><h3>🪪 Aadhaar & Documents</h3><div class="services">
-<div class="service"><span class="emoji">🪪</span><strong>UIDAI Aadhaar</strong><a href="https://uidai.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">📥</span><strong>My Aadhaar</strong><a href="https://myaadhaar.uidai.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">📱</span><strong>DigiLocker</strong><a href="https://www.digilocker.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">💳</span><strong>PAN Card</strong><a href="https://www.protean-tinpan.com/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">🗳️</span><strong>Voter Services</strong><a href="https://voters.eci.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">🚗</span><strong>Driving Licence</strong><a href="https://parivahan.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">🛂</span><strong>Passport</strong><a href="https://www.passportindia.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">🍚</span><strong>Bihar Ration Card</strong><a href="https://epds.bihar.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-</div></div>
-<div class="category"><h3>🎓 Bihar Board & Results</h3><div class="services">
-<div class="service"><span class="emoji">📚</span><strong>Matric Portal</strong><a href="https://secondary.biharboardonline.org/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">📚</span><strong>Inter Portal</strong><a href="https://seniorsecondary.biharboardonline.com/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">🎫</span><strong>Admit Card / Registration</strong><a href="https://biharboardonline.com/" target="_blank" rel="noopener">BSEB ↗</a></div>
-<div class="service"><span class="emoji">🏆</span><strong>Bihar Board Result</strong><a href="https://results.biharboardonline.com/" target="_blank" rel="noopener">Results ↗</a></div>
-<div class="service"><span class="emoji">🌐</span><strong>BSEB Main Portal</strong><a href="https://biharboardonline.org/" target="_blank" rel="noopener">Open ↗</a></div>
-</div></div>
-<div class="category"><h3>💰 Scholarship & Student Services</h3><div class="services">
-<div class="service"><span class="emoji">🎓</span><strong>MedhaSoft Bihar</strong><a href="https://medhasoft.bihar.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">💵</span><strong>Post Matric Scholarship</strong><a href="https://pmsonline.bihar.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">🏦</span><strong>National Scholarship Portal</strong><a href="https://scholarships.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">📖</span><strong>National Academic Depository</strong><a href="https://nad.digilocker.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-</div></div>
-<div class="category"><h3>🧑‍🎓 Entrance Exams</h3><div class="services">
-<div class="service"><span class="emoji">⚙️</span><strong>JEE Main</strong><a href="https://jeemain.nta.nic.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">🩺</span><strong>NEET UG</strong><a href="https://neet.nta.nic.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">🎓</span><strong>CUET UG</strong><a href="https://cuet.nta.nic.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">🏫</span><strong>Bihar Polytechnic DCECE / ITICAT</strong><a href="https://bceceboard.bihar.gov.in/" target="_blank" rel="noopener">BCECEB ↗</a></div>
-<div class="service"><span class="emoji">📚</span><strong>NTA Official</strong><a href="https://nta.ac.in/" target="_blank" rel="noopener">Open ↗</a></div>
-</div></div>
-<div class="category"><h3>👮 Government Jobs</h3><div class="services">
-<div class="service"><span class="emoji">🇮🇳</span><strong>SSC</strong><a href="https://ssc.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">🚆</span><strong>Railway Recruitment</strong><a href="https://www.rrbapply.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">🏛️</span><strong>UPSC</strong><a href="https://upsc.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">📋</span><strong>BPSC</strong><a href="https://bpsc.bihar.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">👮</span><strong>Bihar Police / CSBC</strong><a href="https://csbc.bihar.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">🪖</span><strong>Indian Army</strong><a href="https://joinindianarmy.nic.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">✈️</span><strong>Indian Air Force</strong><a href="https://agnipathvayu.cdac.in/" target="_blank" rel="noopener">Open ↗</a></div>
-</div></div>
-<div class="category"><h3>🌐 Other Useful Services</h3><div class="services">
-<div class="service"><span class="emoji">🏦</span><strong>PFMS Payment Status</strong><a href="https://pfms.nic.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">💳</span><strong>Income Tax Portal</strong><a href="https://www.incometax.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">📱</span><strong>UMANG</strong><a href="https://web.umang.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">🏡</span><strong>PM Awas Yojana</strong><a href="https://pmaymis.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">🌾</span><strong>PM Kisan</strong><a href="https://pmkisan.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">📢</span><strong>National Portal of India</strong><a href="https://www.india.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-</div></div>
-</div>
-<div class="note"><b>⚠️ जरूरी सूचना:</b> यह निजी जानकारी/लिंक डायरेक्टरी है, सरकारी वेबसाइट नहीं। आवेदन और भुगतान संबंधित सरकारी पोर्टल पर ही करें। अपना Aadhaar OTP, बैंक OTP, पासवर्ड या दस्तावेज किसी अनजान व्यक्ति को न दें।</div>
-<div class="adbox">Advertisement space — AdSense approval और ad code मिलने के बाद यहाँ विज्ञापन दिख सकता है।</div>
-<div id="noResult" class="note hidden">कोई सेवा नहीं मिली। दूसरा नाम लिखकर खोजें।</div>
-</div></section>
+#cyber-cafe .hero p {
+  margin: 7px;
+  font-size: 14px;
+  color: #c5e7ff;
+}
 
-<section id="social"><div class="wrap reveal"><div class="kicker">04 / Connect</div><h2>मुझसे जुड़ें</h2>
-<div class="socials"><a class="social" href="https://www.instagram.com/parjapati_ji_121" target="_blank" rel="noopener">📸 Instagram ↗</a><a class="social" href="https://youtube.com/@parjapatishivam143" target="_blank" rel="noopener">▶️ YouTube ↗</a></div>
-</div></section>
+#cyber-cafe .search {
+  width: 100%;
+  padding: 15px;
+  margin: 20px 0;
+  background: #101c30;
+  color: white;
+  border: 1px solid #087cff;
+  border-radius: 12px;
+  font-size: 16px;
+  outline: none;
+  transition: .3s;
+}
 
-<section id="privacy"><div class="wrap reveal"><div class="kicker">05 / Information</div><h2>Privacy & Disclaimer</h2><div class="info"><p>यह वेबसाइट केवल जानकारी और आधिकारिक वेबसाइटों के लिंक उपलब्ध कराती है। हम इस पेज पर आपका Aadhaar, OTP, बैंक विवरण या पासवर्ड नहीं माँगते और न ही सरकारी आवेदन जमा करते हैं। बाहरी वेबसाइटों की सामग्री और नियम उनके अपने नियंत्रण में हैं। किसी भी सेवा का उपयोग करने से पहले उसका URL और आधिकारिक स्थिति जाँचें।</p></div></div></section>
-<footer>© 2026 Shivam Prajapati · Personal Portfolio & Digital Seva Directory<br>यह सरकारी वेबसाइट नहीं है। सभी ट्रेडमार्क उनके संबंधित मालिकों के हैं।</footer>
+#cyber-cafe .search:focus {
+  box-shadow: 0 0 18px #008cff99;
+  border-color: #00c8ff;
+}
 
-<script>
-const words=["Student","Computer Learner","Web Creator","Future Entrepreneur"];
-let wi=0,ci=0,del=false;const typing=document.getElementById("typing");
-function typeText(){const w=wor
+#cyber-cafe .search::placeholder {
+  color: #8ca9c8;
+}
+
+#cyber-cafe .category {
+  background: linear-gradient(145deg,#0c1729,#101f35);
+  padding: 16px;
+  margin: 20px 0;
+  border: 1px solid #1b3d60;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px #0008;
+  animation: fadeUp .7s ease both;
+}
+
+#cyber-cafe .category h3 {
+  color: #37baff;
+  font-size: 19px;
+  margin: 0 0 15px;
+  border-bottom: 1px solid #24537c;
+  padding-bottom: 12px;
+  text-shadow: 0 0 10px #008cff55;
+}
+
+#cyber-cafe .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(145px,1fr));
+  gap: 13px;
+}
+
+#cyber-cafe .service {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: linear-gradient(145deg,#14243b,#0b1628);
+  border: 1px solid #24466c;
+  border-radius: 13px;
+  padding: 14px;
+  min-height: 130px;
+  text-align: center;
+  transition: transform .35s, box-shadow .35s, border-color .35s;
+  animation: fadeUp .6s ease both;
+}
+
+#cyber-cafe .service:hover {
+  transform: translateY(-7px) scale(1.025);
+  border-color: #00bfff;
+  box-shadow: 0 0 20px #008cff55;
+}
+
+#cyber-cafe .service .emoji {
+  font-size: 29px;
+  filter: drop-shadow(0 0 7px #00aaff);
+  transition: transform .4s;
+}
+
+#cyber-cafe .service:hover .emoji {
+  transform: scale(1.2) rotate(8deg);
+}
+
+#cyber-cafe .service strong {
+  color: #e5f3ff;
+  font-size: 14px;
+  margin: 9px 0;
+}
+
+#cyber-cafe .service a {
+  display: block;
+  background: linear-gradient(90deg,#0759d5,#00a9e8);
+  color: white;
+  padding: 10px 5px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: bold;
+  transition: .3s;
+  box-shadow: 0 0 10px #008cff44;
+}
+
+#cyber-cafe .service a:hover {
+  background: linear-gradient(90deg,#00a9e8,#0759d5);
+  box-shadow: 0 0 18px #00bfffaa;
+  transform: scale(1.04);
+}
+
+#cyber-cafe .no-result {
+  display: none;
+  text-align: center;
+  padding: 20px;
+  color: #ff7777;
+}
+
+#cyber-cafe .notice {
+  background: #302711;
+  border-left: 4px solid #ffbd35;
+  color: #ffe4a0;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+#cyber-cafe .footer {
+  background: linear-gradient(135deg,#020617,#082c58);
+  color: white;
+  text-align: center;
+  padding: 23px;
+  border: 1px solid #087cff66;
+  border-radius: 14px;
+  margin-top: 22px;
+  box-shadow: 0 0 20px #007bff30;
+}
+
+#cyber-cafe .footer h3 {
+  color: #42c5ff;
+  text-shadow: 0 0 12px #008cff;
+}
+
+@keyframes heroFlow {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+@keyframes titleGlow {
+  from {text-shadow: 0 0 5px #00aaff;}
+  to {text-shadow: 0 0 20px #00cfff, 0 0 30px #007bff;}
+}
+
+@keyframes fadeUp {
+  from {opacity: 0; transform: translateY(18px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+@media (max-width: 400px) {
+  #cyber-cafe .grid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+}
