@@ -1,213 +1,98 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Personal portfolio and digital services directory of Shivam Prajapati, featuring education, computers, and useful official service links.">
-<meta name="theme-color" content="#080812">
-<title>Shivam Prajapati | Portfolio & Digital Seva</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d1b">
+<title>SHIVAM AI — Digital Footprint Finder</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
-:root{--bg:#070710;--panel:rgba(255,255,255,.055);--line:rgba(255,255,255,.12);--txt:#f7f7ff;--muted:#aaaabd;--purple:#9b7cff;--cyan:#45dcff;--green:#6af0aa}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{font-family:Inter,Arial,sans-serif;background:var(--bg);color:var(--txt);overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;z-index:-2;background:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(#000,transparent 95%)}
-#particles{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
-.dot{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;opacity:.35;animation:float linear infinite}
-@keyframes float{from{transform:translateY(105vh) translateX(0)}to{transform:translateY(-10vh) translateX(70px)}}
-a{color:inherit;text-decoration:none}
-.wrap{width:min(1120px,92%);margin:auto}
-nav{position:fixed;top:12px;left:50%;transform:translateX(-50%);width:min(1120px,94%);z-index:50;background:rgba(10,10,20,.82);backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:18px;padding:13px 18px;box-shadow:0 12px 40px #0008}
-.navrow{display:flex;align-items:center;justify-content:space-between;gap:15px}
-.logo{font:700 20px 'Space Grotesk';white-space:nowrap}.logo b{color:var(--purple)}
-.links{display:flex;gap:18px;align-items:center;font-size:13px;color:#d0cfe0}.links a:hover{color:var(--cyan)}
-.menu{display:none;background:none;border:1px solid var(--line);color:white;padding:8px 11px;border-radius:9px}
-.hero{min-height:100vh;display:flex;align-items:center;padding:125px 0 70px}
-.heroGrid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:55px}
-.pill{display:inline-flex;align-items:center;gap:9px;padding:9px 14px;border:1px solid var(--line);border-radius:99px;background:var(--panel);color:#d8d1ff;font-size:12px;margin-bottom:22px}
-.pulse{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 14px var(--green)}
-h1{font:700 clamp(43px,7vw,82px)/.98 'Space Grotesk';letter-spacing:-3px}
-.gradient{background:linear-gradient(90deg,#fff,#b9a8ff 48%,var(--cyan));background-clip:text;color:transparent}
-.typing{font-size:clamp(20px,3vw,29px);margin-top:20px;color:#ddd;min-height:38px}.typing span{color:var(--cyan)}
-.lead{color:var(--muted);font-size:15px;line-height:1.85;max-width:610px;margin:17px 0 26px}
-.actions{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border:1px solid var(--line);border-radius:12px;font-weight:700;font-size:13px;transition:.25s;background:var(--panel)}
-.btn.primary{background:linear-gradient(135deg,#9b7cff,#6244e9);border:0;box-shadow:0 9px 30px #7655ff44}
-.btn:hover{transform:translateY(-3px);box-shadow:0 12px 28px #0008}
-.profile{display:flex;justify-content:center;position:relative;isolation:isolate}
-.profile:before{content:"";position:absolute;width:310px;height:310px;border-radius:50%;background:var(--purple);filter:blur(100px);opacity:.22;z-index:-1}
-.orbit{position:absolute;width:min(390px,90vw);aspect-ratio:1;border:1px solid #9b7cff55;border-radius:50%;animation:spin 18s linear infinite}
-.orbit:after{content:"";position:absolute;width:10px;height:10px;top:12px;left:50%;border-radius:50%;background:var(--cyan);box-shadow:0 0 18px var(--cyan)}
-@keyframes spin{to{transform:rotate(360deg)}}
-.photo{width:min(330px,72vw);height:min(430px,94vw);object-fit:cover;object-position:center 25%;border-radius:170px 170px 30px 30px;border:2px solid #b9a8ff88;box-shadow:0 0 0 9px #ffffff08,0 25px 80px #000b;z-index:1}
-section{padding:82px 0}
-.kicker{font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:800;color:var(--cyan)}
-h2{font:700 clamp(30px,5vw,43px) 'Space Grotesk';letter-spacing:-1.4px;margin:7px 0 28px}
-.aboutGrid,.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.card,.info{position:relative;overflow:hidden;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:23px;backdrop-filter:blur(14px);transition:.3s}
-.card:before{content:"";position:absolute;inset:-70px;background:radial-gradient(circle,#9b7cff22,transparent 48%);opacity:0;transition:.3s;pointer-events:none}
-.card:hover,.info:hover{transform:translateY(-5px);border-color:#9b7cff88}
-.card:hover:before{opacity:1}
-.card>*{position:relative}
-.card h3,.info h3{font-size:17px}.card p,.info p{color:var(--muted);font-size:13px;line-height:1.75;margin-top:8px}
-.info p{font-size:14px}
-.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
-.stat{padding:10px 13px;border:1px solid var(--line);border-radius:12px;color:#d8d6e6;font-size:12px;background:#ffffff08}
-.search{width:100%;padding:15px 16px;margin:0 0 20px;border:1px solid var(--line);border-radius:13px;background:#ffffff0b;color:white;font-size:15px;outline:none}
-.search:focus{border-color:var(--purple);box-shadow:0 0 0 3px #9b7cff22}
-.category{margin:20px 0;padding:20px;border:1px solid var(--line);border-radius:20px;background:var(--panel);backdrop-filter:blur(12px)}
-.category h3{font:600 20px 'Space Grotesk';margin-bottom:15px}
-.services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.service{display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:9px;text-align:center;min-height:130px;padding:14px 11px;background:#ffffff08;border:1px solid var(--line);border-radius:14px;transition:.25s}
-.service:hover{transform:translateY(-4px);border-color:#45dcff88;background:#45dcff0c}
-.emoji{font-size:25px}.service strong{font-size:13px;line-height:1.4}
-.service a{width:100%;padding:9px 6px;border-radius:8px;background:linear-gradient(135deg,#8063e9,#4b91d8);font-size:12px;font-weight:700}
-.note{margin-top:18px;padding:15px;border:1px solid #e8b64d55;background:#e8b64d0c;border-radius:12px;color:#e5d9b8;font-size:12px;line-height:1.8}
-.adbox{margin:24px 0;padding:18px;border:1px dashed #ffffff35;border-radius:14px;text-align:center;color:#77778b;font-size:12px;min-height:74px}
-.socials{display:flex;gap:12px;flex-wrap:wrap}
-.social{padding:15px 20px;border:1px solid var(--line);border-radius:13px;background:var(--panel);font-weight:700;transition:.25s}
-.social:hover{border-color:var(--purple);transform:translateY(-3px)}
-footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:#858597;font-size:12px;line-height:1.8}
-.reveal{opacity:0;transform:translateY(24px);transition:.7s}.reveal.show{opacity:1;transform:none}
-.hidden{display:none!important}
-@media(max-width:760px){
- .heroGrid{grid-template-columns:1fr;gap:45px}.profile{order:-1;margin-top:28px}
- .photo{height:390px}.orbit{width:340px}
- .links{display:none;position:absolute;top:58px;left:0;right:0;padding:16px;background:#11111e;border:1px solid var(--line);border-radius:13px;flex-direction:column;align-items:flex-start}
- .links.open{display:flex}.menu{display:block}
- .services{grid-template-columns:repeat(2,minmax(0,1fr))}
- .aboutGrid,.grid{grid-template-columns:1fr}
- section{padding:65px 0}h1{letter-spacing:-2px}
-}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
-
-@media(max-width:760px){.navrow{gap:7px}.logo{font-size:17px}}
-
+:root{--bg:#080d1b;--panel:#101a2d;--panel2:#14223a;--line:#263956;--text:#eef5ff;--muted:#9db0ca;--cyan:#43d9ff;--violet:#9c7bff;--green:#55e6ae}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#172b50 0,transparent 38%),radial-gradient(ellipse at 90% 15%,#241b4b 0,transparent 32%),var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
+header{max-width:1120px;margin:auto;padding:22px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{font-weight:900;letter-spacing:1.5px;font-size:19px}.brand span{color:var(--cyan)}.tag{font-size:12px;color:var(--green);border:1px solid #286b5a;padding:7px 10px;border-radius:99px}
+main{max-width:1120px;margin:12px auto 50px;padding:0 18px}.hero{text-align:center;padding:34px 10px 28px}.eyebrow{color:var(--cyan);font-size:12px;letter-spacing:3px;font-weight:800}.hero h1{font-size:clamp(30px,6vw,56px);line-height:1.08;margin:14px 0;background:linear-gradient(90deg,#fff,#7ee7ff,#b6a0ff);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);max-width:650px;margin:0 auto;line-height:1.7}
+.layout{display:grid;grid-template-columns:1fr 1fr;gap:18px}.card{background:linear-gradient(145deg,#14233bde,#0e1729f2);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 18px 55px #0005;min-width:0}.card h2{font-size:18px;margin:0 0 7px}.sub{font-size:13px;color:var(--muted);line-height:1.55;margin:0 0 18px}
+.upload{border:1.5px dashed #45658b;border-radius:17px;min-height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:18px;background:#0b1425;cursor:pointer}.upload:hover{border-color:var(--cyan)}.upload .symbol{font-size:34px}.upload strong{margin:8px 0 4px}.upload small{color:var(--muted)}#preview{max-width:100%;max-height:190px;border-radius:12px;display:none;margin-top:12px}
+label{display:block;font-size:13px;color:#c9d8ed;margin:14px 0 7px}input[type=text]{width:100%;background:#091324;border:1px solid #304766;border-radius:12px;padding:13px;color:white;font-size:15px;outline:none}input:focus{border-color:var(--cyan)}.consent{display:flex;gap:10px;align-items:flex-start;color:var(--muted);font-size:12px;line-height:1.5;margin:16px 0}.consent input{margin-top:3px;accent-color:var(--cyan)}
+.btn{border:0;border-radius:12px;padding:13px 17px;background:linear-gradient(100deg,#1dbfe9,#8065f4);color:#07101f;font-weight:850;font-size:14px;cursor:pointer;width:100%;box-shadow:0 8px 25px #3d8cff30}.btn:disabled{opacity:.4;cursor:not-allowed}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px}.chip{font-size:11px;border:1px solid #314968;border-radius:99px;padding:7px 10px;color:#b9cce4}
+.results{margin-top:18px}.result-list{display:grid;grid-template-columns:1fr 1fr;gap:10px}.result-link{display:block;text-decoration:none;color:var(--text);border:1px solid #2c4261;background:#0b1527;border-radius:13px;padding:13px;transition:.2s}.result-link:hover{border-color:var(--cyan);transform:translateY(-2px)}.result-link b{display:block;font-size:13px}.result-link small{display:block;color:var(--muted);margin-top:4px;font-size:11px}
+.notice{border:1px solid #66552d;background:#292313;color:#f4dfaa;padding:13px 15px;border-radius:13px;font-size:12px;line-height:1.6;margin-top:17px}.privacy{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}.mini{background:#0b1527;border:1px solid #263956;border-radius:14px;padding:13px}.mini b{display:block;font-size:13px}.mini small{color:var(--muted);font-size:11px;line-height:1.4}
+footer{text-align:center;color:#7589a5;font-size:11px;padding:22px 12px 30px}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.hero{padding-top:22px}.card{padding:18px}.privacy{grid-template-columns:1fr}.result-list{grid-template-columns:1fr 1fr}}
+@media(max-width:380px){.result-list{grid-template-columns:1fr}.tag{font-size:10px}}
 </style>
 </head>
 <body>
-<div id="particles"></div>
-<nav><div class="navrow">
-<a class="logo" href="#home">SHIVAM<b>.</b></a>
-<button class="menu" id="menuBtn" aria-label="Menu">☰</button>
-<div class="links" id="navLinks"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#digital-seva">Digital Seva</a><a href="#social">Social</a></div>
-
-</div></nav>
-
-
-<header class="hero" id="home"><div class="wrap heroGrid">
-<div>
-<div class="pill"><i class="pulse"></i> Learning • Creating • Growing</div>
-<h1>PARJAPATI<br><span class="gradient">SHIVAM</span></h1>
-<div class="typing">I'm a <span id="typing"></span></div>
-<p class="lead">Welcome to my personal website. Here you can learn about me and find useful official links for education, government services, and important online portals.</p>
-<div class="actions"><a class="btn primary" href="#about">About Me ↓</a><a class="btn" href="#digital-seva">Digital Seva ↗</a></div>
+<header><div class="brand">SHIVAM <span>AI</span></div><div class="tag">● PRIVACY-FIRST SEARCH</div></header>
+<main>
+<section class="hero">
+<div class="eyebrow">YOUR ONLINE PRESENCE, IN ONE PLACE</div>
+<h1>Digital Footprint Finder</h1>
+<p>अपनी सार्वजनिक ऑनलाइन मौजूदगी को व्यवस्थित तरीके से खोजें। अपनी फोटो का स्थानीय प्रीव्यू देखें और अपने नाम या यूज़रनेम से सार्वजनिक वेब सर्च खोलें।</p>
+</section>
+<div class="layout">
+<section class="card">
+<h2>01 · अपनी फोटो चुनें</h2>
+<p class="sub">फोटो केवल इसी ब्राउज़र में प्रीव्यू होगी। इसे किसी सर्वर पर अपलोड नहीं किया जाता और इससे चेहरे की पहचान नहीं की जाती।</p>
+<label class="upload" for="photo"><span class="symbol">▧</span><strong>फोटो चुनने के लिए टैप करें</strong><small>JPG, PNG या WEBP</small><img id="preview" alt="आपकी चुनी हुई फोटो का प्रीव्यू"></label>
+<input id="photo" type="file" accept="image/png,image/jpeg,image/webp" hidden>
+<div class="chips"><span class="chip">स्थानीय प्रीव्यू</span><span class="chip">कोई फेस रिकग्निशन नहीं</span><span class="chip">कोई फोटो स्टोरेज नहीं</span></div>
+</section>
+<section class="card">
+<h2>02 · अपनी सार्वजनिक जानकारी</h2>
+<p class="sub">केवल अपनी जानकारी या उस व्यक्ति की जानकारी भरें जिसने स्पष्ट अनुमति दी हो।</p>
+<label for="person">नाम / सार्वजनिक नाम</label>
+<input id="person" type="text" maxlength="80" placeholder="उदाहरण: Shivam Kumar">
+<label for="handle">यूज़रनेम (वैकल्पिक)</label>
+<input id="handle" type="text" maxlength="60" placeholder="उदाहरण: shivam123">
+<label class="consent"><input id="agree" type="checkbox"><span>मैं यह खोज अपनी जानकारी के लिए कर रहा/रही हूँ या मेरे पास संबंधित व्यक्ति की अनुमति है। मैं निजी जानकारी खोजने या किसी को परेशान करने के लिए इसका उपयोग नहीं करूँगा/करूँगी।</span></label>
+<button class="btn" id="searchBtn" disabled>मेरी सार्वजनिक मौजूदगी खोजें ↗</button>
+<div class="notice">ध्यान दें: यह टूल सर्च इंजन में खोज लिंक खोलता है। यह किसी व्यक्ति की असली पहचान प्रमाणित नहीं करता और न ही निजी अकाउंट, पासवर्ड, फोन नंबर या छिपी हुई जानकारी निकालता है।</div>
+</section>
 </div>
-<div class="profile"><div class="orbit"></div><img class="photo" src="photo.jpg" alt="Profile photo of Shivam Prajapati"></div>
-</div></header>
-
-<section id="about"><div class="wrap reveal">
-<div class="kicker">01 / About</div><h2>About Me</h2>
-<div class="aboutGrid">
-<div class="info"><h3>My Story</h3><p>I am Shivam Prajapati. I am interested in computers, technology, and learning new digital skills. This website shares my learning journey and useful online resources.</p><div class="stats"><span class="stat">💻 Computer Learning</span><span class="stat">📚 Student</span><span class="stat">🚀 Future Creator</span></div></div>
-<div class="info"><h3>Quick Profile</h3><p><b>Name:</b> Shivam Prajapati<br><b>Interests:</b> Computers and Technology<br><b>Website:</b> Personal Portfolio + Digital Seva Directory</p></div>
-</div></div></section>
-
-<section id="skills"><div class="wrap reveal"><div class="kicker">02 / Skills</div><h2>My Interests</h2>
-<div class="grid">
-<div class="card"><h3>💻 Computer Skills</h3><p>Learning computer applications and digital tools.</p></div>
-<div class="card"><h3>🌐 Web Development</h3><p>Building and improving websites with HTML, CSS, and JavaScript.</p></div>
-<div class="card"><h3>📖 Learning</h3><p>Learning new information and useful skills alongside my studies.</p></div>
-<div class="card"><h3>🎨 Creativity</h3><p>Working on new digital ideas and creative projects.</p></div>
-</div></div></section>
-
-<section id="digital-seva"><div class="wrap reveal">
-<div class="kicker">03 / Online Resources</div><h2>🌐 SHIVAM DIGITAL SEVA</h2>
-<p class="lead">Official portals for important online services in Bihar and across India, all in one place. Check the rules and fees on each portal before applying.</p>
-<input class="search" id="serviceSearch" type="search" placeholder="🔍 Search services — e.g. Aadhaar, RTPS, Result...">
-<div id="serviceList">
-<div class="category"><h3>🏛️ Bihar RTPS & Certificates</h3><div class="services">
-<div class="service"><span class="emoji">📄</span><strong>Caste Certificate</strong><a href="https://serviceonline.bihar.gov.in/" target="_blank" rel="noopener">Official Portal ↗</a></div>
-<div class="service"><span class="emoji">💰</span><strong>Income Certificate</strong><a href="https://serviceonline.bihar.gov.in/" target="_blank" rel="noopener">Official Portal ↗</a></div>
-<div class="service"><span class="emoji">🏠</span><strong>Residence Certificate</strong><a href="https://serviceonline.bihar.gov.in/" target="_blank" rel="noopener">Official Portal ↗</a></div>
-<div class="service"><span class="emoji">📋</span><strong>EWS Certificate</strong><a href="https://serviceonline.bihar.gov.in/" target="_blank" rel="noopener">Official Portal ↗</a></div>
-<div class="service"><span class="emoji">📑</span><strong>Application Status</strong><a href="https://serviceonline.bihar.gov.in/" target="_blank" rel="noopener">Check ↗</a></div>
-<div class="service"><span class="emoji">🏢</span><strong>Bihar RTPS</strong><a href="https://rtps.bihar.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-</div></div>
-<div class="category"><h3>🪪 Aadhaar & Documents</h3><div class="services">
-<div class="service"><span class="emoji">🪪</span><strong>UIDAI Aadhaar</strong><a href="https://uidai.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">📥</span><strong>My Aadhaar</strong><a href="https://myaadhaar.uidai.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">📱</span><strong>DigiLocker</strong><a href="https://www.digilocker.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">💳</span><strong>PAN Card</strong><a href="https://www.protean-tinpan.com/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">🗳️</span><strong>Voter Services</strong><a href="https://voters.eci.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">🚗</span><strong>Driving Licence</strong><a href="https://parivahan.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">🛂</span><strong>Passport</strong><a href="https://www.passportindia.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">🍚</span><strong>Bihar Ration Card</strong><a href="https://epds.bihar.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-</div></div>
-<div class="category"><h3>🎓 Bihar Board & Results</h3><div class="services">
-<div class="service"><span class="emoji">📚</span><strong>Matric Portal</strong><a href="https://secondary.biharboardonline.org/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">📚</span><strong>Inter Portal</strong><a href="https://seniorsecondary.biharboardonline.com/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">🎫</span><strong>Admit Card / Registration</strong><a href="https://biharboardonline.com/" target="_blank" rel="noopener">BSEB ↗</a></div>
-<div class="service"><span class="emoji">🏆</span><strong>Bihar Board Result</strong><a href="https://results.biharboardonline.com/" target="_blank" rel="noopener">Results ↗</a></div>
-<div class="service"><span class="emoji">🌐</span><strong>BSEB Main Portal</strong><a href="https://biharboardonline.org/" target="_blank" rel="noopener">Open ↗</a></div>
-</div></div>
-<div class="category"><h3>💰 Scholarship & Student Services</h3><div class="services">
-<div class="service"><span class="emoji">🎓</span><strong>MedhaSoft Bihar</strong><a href="https://medhasoft.bihar.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">💵</span><strong>Post Matric Scholarship</strong><a href="https://pmsonline.bihar.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">🏦</span><strong>National Scholarship Portal</strong><a href="https://scholarships.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">📖</span><strong>National Academic Depository</strong><a href="https://nad.digilocker.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-</div></div>
-<div class="category"><h3>🧑‍🎓 Entrance Exams</h3><div class="services">
-<div class="service"><span class="emoji">⚙️</span><strong>JEE Main</strong><a href="https://jeemain.nta.nic.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">🩺</span><strong>NEET UG</strong><a href="https://neet.nta.nic.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">🎓</span><strong>CUET UG</strong><a href="https://cuet.nta.nic.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">🏫</span><strong>Bihar Polytechnic DCECE / ITICAT</strong><a href="https://bceceboard.bihar.gov.in/" target="_blank" rel="noopener">BCECEB ↗</a></div>
-<div class="service"><span class="emoji">📚</span><strong>NTA Official</strong><a href="https://nta.ac.in/" target="_blank" rel="noopener">Open ↗</a></div>
-</div></div>
-<div class="category"><h3>👮 Government Jobs</h3><div class="services">
-<div class="service"><span class="emoji">🇮🇳</span><strong>SSC</strong><a href="https://ssc.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">🚆</span><strong>Railway Recruitment</strong><a href="https://www.rrbapply.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">🏛️</span><strong>UPSC</strong><a href="https://upsc.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">📋</span><strong>BPSC</strong><a href="https://bpsc.bihar.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">👮</span><strong>Bihar Police / CSBC</strong><a href="https://csbc.bihar.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">🪖</span><strong>Indian Army</strong><a href="https://joinindianarmy.nic.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">✈️</span><strong>Indian Air Force</strong><a href="https://agnipathvayu.cdac.in/" target="_blank" rel="noopener">Open ↗</a></div>
-</div></div>
-<div class="category"><h3>🌐 Other Useful Services</h3><div class="services">
-<div class="service"><span class="emoji">🏦</span><strong>PFMS Payment Status</strong><a href="https://pfms.nic.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">💳</span><strong>Income Tax Portal</strong><a href="https://www.incometax.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">📱</span><strong>UMANG</strong><a href="https://web.umang.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">🏡</span><strong>PM Awas Yojana</strong><a href="https://pmaymis.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">🌾</span><strong>PM Kisan</strong><a href="https://pmkisan.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-<div class="service"><span class="emoji">📢</span><strong>National Portal of India</strong><a href="https://www.india.gov.in/" target="_blank" rel="noopener">Open ↗</a></div>
-</div></div>
-</div>
-<div class="note"><b>⚠️ Important Notice:</b> This is a private information and link directory, not a government website. Submit applications and payments only through the relevant official government portals. Never share your Aadhaar OTP, bank OTP, password, or documents with unknown people.</div>
-<div class="adbox">Advertisement space — Ads may appear here after AdSense approval and ad code integration.</div>
-<div id="noResult" class="note hidden">No services found. Try another search term.</div>
-</div></section>
-
-<section id="social"><div class="wrap reveal"><div class="kicker">04 / Connect</div><h2>Connect With Me</h2>
-<div class="socials"><a class="social" href="https://www.instagram.com/parjapati_ji_121" target="_blank" rel="noopener">📸 Instagram ↗</a><a class="social" href="https://youtube.com/@parjapatishivam143" target="_blank" rel="noopener">▶️ YouTube ↗</a></div>
-</div></section>
-
-<section id="privacy"><div class="wrap reveal"><div class="kicker">05 / Information</div><h2>Privacy & Disclaimer</h2><div class="info"><p>This website provides information and links to official websites only. We do not ask for your Aadhaar number, OTP, bank details, or password on this page, and we do not submit government applications. External websites control their own content and rules. Check the URL and official status before using any service.</p></div></div></section>
-<footer>© 2026 Shivam Prajapati · Personal Portfolio & Digital Seva Directory<br>This is not a government website. All trademarks belong to their respective owners.</footer>
-
+<section class="card results" id="results" hidden>
+<h2>03 · सार्वजनिक वेब सर्च</h2>
+<p class="sub" id="summary">आपकी खोज के लिए लिंक तैयार हैं।</p>
+<div class="result-list" id="links"></div>
+</section>
+<section class="privacy">
+<div class="mini"><b>🔒 Privacy first</b><small>फोटो आपके डिवाइस पर ही रहती है।</small></div>
+<div class="mini"><b>🌐 Public sources</b><small>केवल सार्वजनिक सर्च पेजों के लिंक।</small></div>
+<div class="mini"><b>🧭 User controlled</b><small>आप तय करते हैं कि कौन-सी खोज खोलनी है।</small></div>
+</section>
+</main>
+<footer>SHIVAM AI · Digital Footprint Finder · सुरक्षित और जिम्मेदार उपयोग के लिए</footer>
 <script>
-const words=["Student","Computer Learner","Web Creator","Future Entrepreneur"];
-let wi=0,ci=0,del=false;const typing=document.getElementById("typing");
-function typeText(){const w=words[wi];typing.textContent=w.slice(0,ci);if(!del&&ci<w.length)ci++;else if(del&&ci>0)ci--;else if(!del){del=true;setTimeout(typeText,900);return}else{del=false;wi=(wi+1)%words.length}setTimeout(typeText,del?48:90)}typeText();
-for(let i=0;i<32;i++){const d=document.createElement("i");d.className="dot";d.style.left=Math.random()*100+"%";d.style.animationDuration=(9+Math.random()*15)+"s";d.style.animationDelay=(-Math.random()*18)+"s";document.getElementById("particles").appendChild(d)}
-const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add("show")}),{threshold:.1});
-document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
-document.getElementById("menuBtn").addEventListener("click",()=>document.getElementById("navLinks").classList.toggle("open"));
-document.querySelectorAll("#navLinks a").forEach(a=>a.addEventListener("click",()=>document.getElementById("navLinks").classList.remove("open")));
-const search=document.getElementById("serviceSearch"),noResult=document.getElementById("noResult");
-search.addEventListener("input",()=>{const q=search.value.toLocaleLowerCase().trim();let total=0;document.querySelectorAll(".category").forEach(cat=>{let count=0;cat.querySelectorAll(".service").forEach(card=>{const show=card.innerText.toLocaleLowerCase().includes(q);card.classList.toggle("hidden",!show);if(show)count++});cat.classList.toggle("hidden",count===0);total+=count});noResult.classList.toggle("hidden",total!==0)});
-
-
+const photo=document.getElementById('photo'), preview=document.getElementById('preview');
+const agree=document.getElementById('agree'), person=document.getElementById('person'), handle=document.getElementById('handle'), btn=document.getElementById('searchBtn');
+photo.addEventListener('change',()=>{
+  const file=photo.files && photo.files[0];
+  if(!file){preview.style.display='none';return;}
+  if(!['image/jpeg','image/png','image/webp'].includes(file.type)){alert('कृपया JPG, PNG या WEBP फोटो चुनें।');photo.value='';return;}
+  const reader=new FileReader();
+  reader.onload=()=>{preview.src=reader.result;preview.style.display='block';};
+  reader.readAsDataURL(file);
+});
+function update(){btn.disabled=!(agree.checked && (person.value.trim() || handle.value.trim()));}
+agree.addEventListener('change',update);person.addEventListener('input',update);handle.addEventListener('input',update);
+function addLink(container,title,desc,url){const a=document.createElement('a');a.className='result-link';a.href=url;a.target='_blank';a.rel='noopener noreferrer';const b=document.createElement('b');b.textContent=title;const s=document.createElement('small');s.textContent=desc;a.append(b,s);container.appendChild(a);}
+btn.addEventListener('click',()=>{
+  const name=person.value.trim(), user=handle.value.trim().replace(/^@/,'');
+  if(!agree.checked || (!name&&!user))return;
+  const q=[name,user].filter(Boolean).join(' ');
+  const enc=encodeURIComponent('"'+q+'"');
+  const box=document.getElementById('links');box.replaceChildren();
+  addLink(box,'Google पर वेब खोज','सार्वजनिक वेब पेज',`https://www.google.com/search?q=${enc}`);
+  addLink(box,'Bing पर वेब खोज','सार्वजनिक वेब पेज',`https://www.bing.com/search?q=${enc}`);
+  addLink(box,'Google Images','सार्वजनिक इमेज परिणाम',`https://www.google.com/search?tbm=isch&q=${enc}`);
+  addLink(box,'Instagram','यूज़रनेम/नाम की सार्वजनिक खोज',`https://www.google.com/search?q=${encodeURIComponent('site:instagram.com '+q)}`);
+  addLink(box,'Facebook','सार्वजनिक पेज और प्रोफाइल परिणाम',`https://www.google.com/search?q=${encodeURIComponent('site:facebook.com '+q)}`);
+  addLink(box,'YouTube','सार्वजनिक चैनल/वीडियो परिणाम',`https://www.youtube.com/results?search_query=${encodeURIComponent(q)}`);
+  addLink(box,'LinkedIn','सार्वजनिक प्रोफाइल परिणाम',`https://www.google.com/search?q=${encodeURIComponent('site:linkedin.com/in '+q)}`);
+  addLink(box,'X','सार्वजनिक पोस्ट/प्रोफाइल परिणाम',`https://www.google.com/search?q=${encodeURIComponent('site:x.com '+q)}`);
+  document.getElementById('summary').textContent='“'+q+'” के लिए सर्च लिंक तैयार हैं। हर लिंक अलग से खोलें और परिणामों की पुष्टि स्वयं करें।';
+  document.getElementById('results').hidden=false;
+  document.getElementById('results').scrollIntoView({behavior:'smooth',block:'start'});
+});
 </script>
 </body>
 </html>
