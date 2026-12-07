@@ -1,408 +1,381 @@
 
-<!DOCTYPE html>
-<html lang="hi">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Shivam Digital Seva - Government Online Services, Education and Personal Portfolio">
-<title>Shivam Digital Seva | Shivam Prajapati</title>
+<!-- SHIVAM DIGITAL SEVA - CYBER CAFE PORTAL -->
+<section id="cyber-cafe">
 
 <style>
-*{
- margin:0;
- padding:0;
- box-sizing:border-box;
- scroll-behavior:smooth;
+#cyber-cafe {
+  font-family: Arial, sans-serif;
+  padding: 20px 12px;
+  background: #f3f6fb;
+  color: #172033;
 }
-body{
- font-family:Arial,sans-serif;
- background:#070b18;
- color:#fff;
- overflow-x:hidden;
+#cyber-cafe * {box-sizing:border-box;}
+#cyber-cafe .hero {
+  background: linear-gradient(135deg,#071b49,#0879bd);
+  color:white;
+  padding:28px 15px;
+  text-align:center;
+  border-radius:16px;
 }
-:root{
- --blue:#00c8ff;
- --purple:#8b5cf6;
- --card:#111a30;
+#cyber-cafe .hero h2 {font-size:25px;margin:0 0 10px;}
+#cyber-cafe .hero p {margin:5px;font-size:14px;}
+#cyber-cafe .search {
+  width:100%;padding:14px;margin:18px 0;
+  border:2px solid #dce4ef;border-radius:10px;
+  font-size:16px;outline:none;
 }
-header{
- position:sticky;
- top:0;
- z-index:100;
- background:rgba(7,11,24,.94);
- backdrop-filter:blur(12px);
- border-bottom:1px solid #263552;
- padding:16px 5%;
- display:flex;
- justify-content:space-between;
- align-items:center;
+#cyber-cafe .category {
+  background:white;padding:15px;margin:20px 0;
+  border-radius:13px;box-shadow:0 3px 12px #0000000c;
 }
-.logo{
- color:var(--blue);
- font-size:20px;
- font-weight:bold;
+#cyber-cafe .category h3 {
+  color:#0755a5;font-size:19px;
+  margin:0 0 14px;
+  border-bottom:2px solid #e5edf7;padding-bottom:10px;
 }
-nav{
- display:flex;
- gap:16px;
- flex-wrap:wrap;
+#cyber-cafe .grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(145px,1fr));
+  gap:12px;
 }
-nav a{
- color:white;
- text-decoration:none;
- font-size:13px;
+#cyber-cafe .service {
+  display:flex;flex-direction:column;
+  justify-content:space-between;
+  background:#f7faff;border:1px solid #e2eaf5;
+  border-radius:11px;padding:13px;
+  min-height:125px;text-align:center;
+  transition:.2s;
 }
-nav a:hover{color:var(--blue)}
-.hero{
- min-height:85vh;
- padding:65px 20px;
- display:flex;
- flex-direction:column;
- justify-content:center;
- align-items:center;
- text-align:center;
- background:radial-gradient(circle at top,#183c65,#070b18 65%);
+#cyber-cafe .service:hover {
+  transform:translateY(-3px);
+  box-shadow:0 5px 14px #00000016;
 }
-.profile{
- width:165px;
- height:165px;
- object-fit:cover;
- border-radius:50%;
- border:4px solid var(--blue);
- box-shadow:0 0 30px #00c8ff80;
- animation:float 3s ease-in-out infinite;
+#cyber-cafe .service .emoji {font-size:28px;}
+#cyber-cafe .service strong {font-size:14px;margin:8px 0;}
+#cyber-cafe .service a {
+  display:block;background:#0759b2;color:white;
+  padding:9px 5px;text-decoration:none;
+  border-radius:7px;font-size:13px;
+  font-weight:bold;
 }
-@keyframes float{
- 0%,100%{transform:translateY(0)}
- 50%{transform:translateY(-13px)}
+#cyber-cafe .no-result {
+  display:none;text-align:center;padding:20px;
+  color:#c0392b;
 }
-.hero h1{
- font-size:clamp(30px,6vw,48px);
- margin:22px 0 10px;
+#cyber-cafe .notice {
+  background:#fff7df;border-left:4px solid #e8a300;
+  padding:13px;border-radius:7px;
+  font-size:13px;line-height:1.7;
 }
-.hero h1 span{color:var(--blue)}
-.typing{
- color:#b7c8e8;
- font-size:19px;
- min-height:28px;
-}
-.hero p{
- max-width:600px;
- line-height:1.8;
- color:#bdc8dc;
- margin:18px auto;
-}
-.btn{
- display:inline-block;
- padding:11px 17px;
- margin:6px 3px;
- border-radius:8px;
- background:linear-gradient(120deg,#087de0,#00c8ff);
- color:white;
- text-decoration:none;
- font-size:14px;
- font-weight:bold;
- transition:.3s;
- border:0;
-}
-.btn:hover{
- transform:translateY(-4px);
- box-shadow:0 8px 20px #00c8ff55;
-}
-section{
- padding:65px 6%;
-}
-.heading{
- text-align:center;
- color:var(--blue);
- font-size:clamp(25px,4vw,34px);
- margin-bottom:15px;
-}
-.subheading{
- text-align:center;
- color:#b9c5dc;
- margin-bottom:35px;
- line-height:1.7;
-}
-.about-box,.education-box{
- max-width:850px;
- margin:auto;
- padding:28px;
- background:var(--card);
- border:1px solid #253654;
- border-radius:16px;
- line-height:1.9;
- text-align:center;
-}
-.grid{
- display:grid;
- grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
- gap:20px;
-}
-.card{
- background:var(--card);
- border:1px solid #263957;
- border-radius:15px;
- padding:22px;
- transition:.35s;
-}
-.card:hover{
- transform:translateY(-7px);
- border-color:var(--blue);
- box-shadow:0 10px 30px #00c8ff18;
-}
-.card h3{
- color:var(--blue);
- margin-bottom:16px;
- font-size:19px;
-}
-.card .btn{
- display:block;
- text-align:center;
- margin:9px 0;
-}
-.education-box h3{
- color:var(--blue);
- margin-bottom:10px;
-}
-.education-box p{color:#d4dced}
-.badge{
- display:inline-block;
- background:#102b49;
- color:#65dfff;
- border:1px solid #17618a;
- padding:7px 13px;
- margin:7px;
- border-radius:20px;
- font-size:13px;
-}
-.reveal{
- opacity:0;
- transform:translateY(35px);
- transition:opacity .8s ease,transform .8s ease;
-}
-.reveal.show{
- opacity:1;
- transform:translateY(0);
-}
-footer{
- text-align:center;
- padding:25px 12px;
- background:#050812;
- border-top:1px solid #263552;
- color:#aab8d0;
- line-height:1.8;
-}
-footer span{color:var(--blue)}
-@media(max-width:600px){
- header{flex-direction:column;gap:12px}
- nav{justify-content:center;gap:12px}
- nav a{font-size:12px}
- section{padding:48px 16px}
- .hero{min-height:75vh}
+#cyber-cafe .footer {
+  background:#071b49;color:white;
+  text-align:center;padding:20px;
+  border-radius:12px;margin-top:20px;
 }
 </style>
-</head>
 
-<body>
-
-<header>
- <div class="logo">⚡ SHIVAM</div>
- <nav>
-  <a href="#home">Home</a>
-  <a href="#about">About</a>
-  <a href="#education">Education</a>
-  <a href="#digital-seva">Digital Seva</a>
- </nav>
-</header>
-
-<!-- HOME -->
-<div class="hero" id="home">
- <img src="profile.jpg" alt="Shivam Prajapati Profile Photo" class="profile">
-
- <h1>Hi, I'm <span>Shivam Prajapati</span></h1>
- <div class="typing" id="typing"></div>
-
- <p>
-  Welcome to my personal website.
-  मैं एक Student, Computer Enthusiast और Future Creator हूँ।
-  यहाँ Education और Digital Government Services की जानकारी मिलेगी।
- </p>
-
- <a class="btn" href="#about">My Profile</a>
- <a class="btn" href="#digital-seva">Explore Services</a>
+<div class="hero">
+  <h2>🌐 SHIVAM DIGITAL SEVA</h2>
+  <p>आपकी सभी Online सरकारी सेवाएँ एक ही जगह</p>
+  <p>Cyber Cafe | Online Form | Admit Card | Result</p>
 </div>
 
-<!-- ABOUT -->
-<section id="about" class="reveal">
- <h2 class="heading">👨‍💻 About Me</h2>
- <p class="subheading">मेरे बारे में कुछ जानकारी</p>
+<input class="search" type="search"
+id="serviceSearch"
+placeholder="🔍 अपनी सेवा खोजें... जैसे Aadhaar, RTPS, Result">
 
- <div class="about-box">
-  <h2 style="color:#00c8ff">Shivam Prajapati</h2>
-  <p>
-   मैं एक Student हूँ और Technology, Computer तथा Digital Services
-   में रुचि रखता हूँ। मेरा लक्ष्य नई चीजें सीखना और अपने
-   ज्ञान से लोगों की मदद करना है।
-  </p>
-  <br>
-  <span class="badge">Student</span>
-  <span class="badge">Computer Enthusiast</span>
-  <span class="badge">Future Creator</span>
- </div>
-</section>
+<!-- BIHAR RTPS -->
+<div class="category">
+<h3>🏛️ Bihar RTPS Services</h3>
+<div class="grid">
 
-<!-- EDUCATION -->
-<section id="education" class="reveal">
- <h2 class="heading">🎓 My Education</h2>
- <p class="subheading">मेरी पढ़ाई और कंप्यूटर शिक्षा</p>
+<div class="service"><span class="emoji">📄</span>
+<strong>जाति प्रमाण पत्र</strong>
+<a href="https://serviceonline.bihar.gov.in/" target="_blank">Apply Now ↗</a></div>
 
- <div class="education-box">
-  <h3>📚 Education Details</h3>
-  <p><b>Current Study:</b> Class 12</p>
-  <p><b>Qualification:</b> Class 10 Passed</p>
-  <p><b>Computer Course:</b> ADCA Completed</p>
-  <p><b>Interest:</b> Technology, Computer & Online Learning</p>
-  <br>
-  <span class="badge">Class 12 Student</span>
-  <span class="badge">ADCA</span>
-  <span class="badge">Computer Learning</span>
- </div>
-</section>
+<div class="service"><span class="emoji">💰</span>
+<strong>आय प्रमाण पत्र</strong>
+<a href="https://serviceonline.bihar.gov.in/" target="_blank">Apply Now ↗</a></div>
 
-<!-- DIGITAL SEVA -->
-<section id="digital-seva" class="reveal">
- <h2 class="heading">🌐 SHIVAM DIGITAL SEVA</h2>
- <p class="subheading">
-  बिहार, झारखंड और भारत सरकार की जरूरी ऑनलाइन सेवाएँ एक ही जगह।
- </p>
+<div class="service"><span class="emoji">🏠</span>
+<strong>निवास प्रमाण पत्र</strong>
+<a href="https://serviceonline.bihar.gov.in/" target="_blank">Apply Now ↗</a></div>
 
- <div class="grid">
+<div class="service"><span class="emoji">📋</span>
+<strong>EWS Certificate</strong>
+<a href="https://serviceonline.bihar.gov.in/" target="_blank">Open Portal ↗</a></div>
 
-  <div class="card">
-   <h3>🎓 Student Zone</h3>
-   <a class="btn" href="https://biharboardonline.bihar.gov.in/" target="_blank" rel="noopener noreferrer">Bihar Board</a>
-   <a class="btn" href="https://results.biharboardonline.com/" target="_blank" rel="noopener noreferrer">Bihar Result</a>
-   <a class="btn" href="https://medhasoft.bihar.gov.in/" target="_blank" rel="noopener noreferrer">Medhasoft Scholarship</a>
-   <a class="btn" href="https://scholarships.gov.in/" target="_blank" rel="noopener noreferrer">NSP Scholarship</a>
-   <a class="btn" href="https://www.nta.ac.in/" target="_blank" rel="noopener noreferrer">NTA Exams</a>
-  </div>
+<div class="service"><span class="emoji">📑</span>
+<strong>Application Status</strong>
+<a href="https://serviceonline.bihar.gov.in/" target="_blank">Check Status ↗</a></div>
 
-  <div class="card">
-   <h3>🏛️ Bihar Government</h3>
-   <a class="btn" href="https://serviceonline.bihar.gov.in/" target="_blank" rel="noopener noreferrer">Bihar RTPS</a>
-   <a class="btn" href="https://bihar.gov.in/" target="_blank" rel="noopener noreferrer">Bihar Government</a>
-   <a class="btn" href="https://state.bihar.gov.in/education/" target="_blank" rel="noopener noreferrer">Education Department</a>
-  </div>
+<div class="service"><span class="emoji">🖨️</span>
+<strong>RTPS Bihar</strong>
+<a href="https://rtps.bihar.gov.in/" target="_blank">Open Portal ↗</a></div>
 
-  <div class="card">
-   <h3>🏛️ Jharkhand Government</h3>
-   <a class="btn" href="https://jharsewa.jharkhand.gov.in/" target="_blank" rel="noopener noreferrer">Jharsewa</a>
-   <a class="btn" href="https://www.jharkhand.gov.in/" target="_blank" rel="noopener noreferrer">Jharkhand Government</a>
-  </div>
+<div class="service"><span class="emoji">🏢</span>
+<strong>Bihar One Services</strong>
+<a href="https://biharone.bihar.gov.in/" target="_blank">Open Portal ↗</a></div>
 
-  <div class="card">
-   <h3>🪪 ID & Documents</h3>
-   <a class="btn" href="https://uidai.gov.in/" target="_blank" rel="noopener noreferrer">Aadhaar Services</a>
-   <a class="btn" href="https://www.protean-tinpan.com/" target="_blank" rel="noopener noreferrer">PAN Services</a>
-   <a class="btn" href="https://voters.eci.gov.in/" target="_blank" rel="noopener noreferrer">Voter ID</a>
-   <a class="btn" href="https://www.digilocker.gov.in/" target="_blank" rel="noopener noreferrer">DigiLocker</a>
-   <a class="btn" href="https://www.passportindia.gov.in/" target="_blank" rel="noopener noreferrer">Passport Seva</a>
-   <a class="btn" href="https://parivahan.gov.in/" target="_blank" rel="noopener noreferrer">Driving Licence</a>
-  </div>
+</div>
+</div>
 
-  <div class="card">
-   <h3>💰 Government Schemes</h3>
-   <a class="btn" href="https://pmkisan.gov.in/" target="_blank" rel="noopener noreferrer">PM Kisan</a>
-   <a class="btn" href="https://beneficiary.nha.gov.in/" target="_blank" rel="noopener noreferrer">Ayushman Bharat</a>
-   <a class="btn" href="https://eshram.gov.in/" target="_blank" rel="noopener noreferrer">E-Shram</a>
-   <a class="btn" href="https://www.epfindia.gov.in/" target="_blank" rel="noopener noreferrer">EPFO / PF</a>
-  </div>
+<!-- AADHAAR AND DOCUMENTS -->
+<div class="category">
+<h3>🪪 Aadhaar & Government Documents</h3>
+<div class="grid">
 
-  <div class="card">
-   <h3>🖥️ Government Services</h3>
-   <a class="btn" href="https://www.india.gov.in/" target="_blank" rel="noopener noreferrer">National Portal of India</a>
-   <a class="btn" href="https://www.umang.gov.in/" target="_blank" rel="noopener noreferrer">UMANG</a>
-   <a class="btn" href="https://www.incometax.gov.in/" target="_blank" rel="noopener noreferrer">Income Tax / ITR</a>
-   <a class="btn" href="https://www.ncs.gov.in/" target="_blank" rel="noopener noreferrer">National Career Service</a>
-   <a class="btn" href="https://www.rrbapply.gov.in/" target="_blank" rel="noopener noreferrer">Railway Recruitment</a>
-  </div>
+<div class="service"><span class="emoji">🪪</span>
+<strong>Aadhaar Official Website</strong>
+<a href="https://uidai.gov.in/" target="_blank">Open ↗</a></div>
 
-  <div class="card">
-   <h3>🚆 Railway & Post</h3>
-   <a class="btn" href="https://www.irctc.co.in/" target="_blank" rel="noopener noreferrer">Train Ticket Booking</a>
-   <a class="btn" href="https://www.indianrail.gov.in/" target="_blank" rel="noopener noreferrer">Railway Information</a>
-   <a class="btn" href="https://www.indiapost.gov.in/" target="_blank" rel="noopener noreferrer">India Post</a>
-  </div>
+<div class="service"><span class="emoji">📥</span>
+<strong>My Aadhaar</strong>
+<a href="https://myaadhaar.uidai.gov.in/" target="_blank">Open ↗</a></div>
 
-  <div class="card">
-   <h3>📋 More Government Portals</h3>
-   <a class="btn" href="https://services.india.gov.in/" target="_blank" rel="noopener noreferrer">Government Services Directory</a>
-   <a class="btn" href="https://www.myscheme.gov.in/" target="_blank" rel="noopener noreferrer">MyScheme</a>
-   <a class="btn" href="https://www.mygov.in/" target="_blank" rel="noopener noreferrer">MyGov India</a>
-  </div>
+<div class="service"><span class="emoji">📱</span>
+<strong>DigiLocker</strong>
+<a href="https://www.digilocker.gov.in/" target="_blank">Open ↗</a></div>
 
- </div>
+<div class="service"><span class="emoji">💳</span>
+<strong>PAN Card</strong>
+<a href="https://www.protean-tinpan.com/" target="_blank">Open ↗</a></div>
 
- <p style="text-align:center;color:#aab8d0;font-size:13px;line-height:1.8;margin-top:30px">
-  नोट: ये बाहरी पोर्टल के लिंक हैं। कुछ सेवाओं के लिए लॉगिन,
-  पात्रता या अधिकृत CSC अनुमति जरूरी हो सकती है।
-  आवेदन से पहले आधिकारिक नियम जरूर जाँचें।
- </p>
-</section>
+<div class="service"><span class="emoji">🗳️</span>
+<strong>Voter ID</strong>
+<a href="https://voters.eci.gov.in/" target="_blank">Open ↗</a></div>
 
-<footer>
- <p>© 2026 <span>Shivam Prajapati</span> | SHIVAM DIGITAL SEVA</p>
- <p>Designed with ❤️ | Education • Technology • Digital Services</p>
-</footer>
+<div class="service"><span class="emoji">🚗</span>
+<strong>Driving Licence</strong>
+<a href="https://parivahan.gov.in/" target="_blank">Open ↗</a></div>
+
+<div class="service"><span class="emoji">🛂</span>
+<strong>Passport</strong>
+<a href="https://www.passportindia.gov.in/" target="_blank">Open ↗</a></div>
+
+<div class="service"><span class="emoji">🍚</span>
+<strong>Bihar Ration Card</strong>
+<a href="https://epds.bihar.gov.in/" target="_blank">Open ↗</a></div>
+
+</div>
+</div>
+
+<!-- BIHAR BOARD -->
+<div class="category">
+<h3>🎓 Bihar Board – Matric & Inter</h3>
+<div class="grid">
+
+<div class="service"><span class="emoji">📚</span>
+<strong>Matric Dummy Registration Card</strong>
+<a href="https://secondary.biharboardonline.org/" target="_blank">Open ↗</a></div>
+
+<div class="service"><span class="emoji">📚</span>
+<strong>Inter Dummy Registration Card</strong>
+<a href="https://seniorsecondary.biharboardonline.com/" target="_blank">Open ↗</a></div>
+
+<div class="service"><span class="emoji">📝</span>
+<strong>Matric Registration</strong>
+<a href="https://secondary.biharboardonline.org/" target="_blank">Open ↗</a></div>
+
+<div class="service"><span class="emoji">📝</span>
+<strong>Inter Registration</strong>
+<a href="https://seniorsecondary.biharboardonline.com/" target="_blank">Open ↗</a></div>
+
+<div class="service"><span class="emoji">🎫</span>
+<strong>Matric Admit Card</strong>
+<a href="https://secondary.biharboardonline.org/" target="_blank">Open ↗</a></div>
+
+<div class="service"><span class="emoji">🎫</span>
+<strong>Inter Admit Card</strong>
+<a href="https://seniorsecondary.biharboardonline.com/" target="_blank">Open ↗</a></div>
+
+<div class="service"><span class="emoji">🏆</span>
+<strong>Matric Result</strong>
+<a href="https://results.biharboardonline.com/" target="_blank">Open ↗</a></div>
+
+<div class="service"><span class="emoji">🏆</span>
+<strong>Inter Result</strong>
+<a href="https://results.biharboardonline.com/" target="_blank">Open ↗</a></div>
+
+<div class="service"><span class="emoji">🌐</span>
+<strong>BSEB Main Portal</strong>
+<a href="https://biharboardonline.org/" target="_blank">Open ↗</a></div>
+
+</div>
+</div>
+
+<!-- SCHOLARSHIP -->
+<div class="category">
+<h3>💰 Scholarship & Student Services</h3>
+<div class="grid">
+
+<div class="service"><span class="emoji">🎓</span>
+<strong>Medhasoft Bihar</strong>
+<a href="https://medhasoft.bihar.gov.in/" target="_blank">Open ↗</a></div>
+
+<div class="service"><span class="emoji">💵</span>
+<strong>Post Matric Scholarship</strong>
+<a href="https://pmsonline.bihar.gov.in/" target="_blank">Open ↗</a></div>
+
+<div class="service"><span class="emoji">🏦</span>
+<strong>National Scholarship Portal</strong>
+<a href="https://scholarships.gov.in/" target="_blank">Open ↗</a></div>
+
+<div class="service"><span class="emoji">📖</span>
+<strong>National Academic Depository</strong>
+<a href="https://nad.digilocker.gov.in/" target="_blank">Open ↗</a></div>
+
+</div>
+</div>
+
+<!-- ENTRANCE EXAMS -->
+<div class="category">
+<h3>🧑‍🎓 Entrance Exam & Admission Forms</h3>
+<div class="grid">
+
+<div class="service"><span class="emoji">⚙️</span>
+<strong>JEE Main</strong>
+<a href="https://jeemain.nta.nic.in/" target="_blank">Apply / Result ↗</a></div>
+
+<div class="service"><span class="emoji">🩺</span>
+<strong>NEET UG</strong>
+<a href="https://neet.nta.nic.in/" target="_blank">Apply / Result ↗</a></div>
+
+<div class="service"><span class="emoji">🎓</span>
+<strong>CUET UG</strong>
+<a href="https://cuet.nta.nic.in/" target="_blank">Open ↗</a></div>
+
+<div class="service"><span class="emoji">🏫</span>
+<strong>Bihar Polytechnic DCECE</strong>
+<a href="https://bceceboard.bihar.gov.in/" target="_blank">Open ↗</a></div>
+
+<div class="service"><span class="emoji">📝</span>
+<strong>Bihar ITICAT</strong>
+<a href="https://bceceboard.bihar.gov.in/" target="_blank">Open ↗</a></div>
+
+<div class="service"><span class="emoji">🏛️</span>
+<strong>Bihar BCECE</strong>
+<a href="https://bceceboard.bihar.gov.in/" target="_blank">Open ↗</a></div>
+
+<div class="service"><span class="emoji">📚</span>
+<strong>NTA Official Portal</strong>
+<a href="https://nta.ac.in/" target="_blank">Open ↗</a></div>
+
+</div>
+</div>
+
+<!-- GOVERNMENT JOBS -->
+<div class="category">
+<h3>👮 Government Job & Recruitment</h3>
+<div class="grid">
+
+<div class="service"><span class="emoji">🇮🇳</span>
+<strong>SSC</strong>
+<a href="https://ssc.gov.in/" target="_blank">Open ↗</a></div>
+
+<div class="service"><span class="emoji">🚆</span>
+<strong>Railway Recruitment</strong>
+<a href="https://www.rrbapply.gov.in/" target="_blank">Open ↗</a></div>
+
+<div class="service"><span class="emoji">🏛️</span>
+<strong>UPSC</strong>
+<a href="https://upsc.gov.in/" target="_blank">Open ↗</a></div>
+
+<div class="service"><span class="emoji">📋</span>
+<strong>BPSC</strong>
+<a href="https://bpsc.bihar.gov.in/" target="_blank">Open ↗</a></div>
+
+<div class="service"><span class="emoji">👮</span>
+<strong>Bihar Police</strong>
+<a href="https://csbc.bihar.gov.in/" target="_blank">Open ↗</a></div>
+
+<div class="service"><span class="emoji">🪖</span>
+<strong>Indian Army</strong>
+<a href="https://joinindianarmy.nic.in/" target="_blank">Open ↗</a></div>
+
+<div class="service"><span class="emoji">✈️</span>
+<strong>Indian Air Force</strong>
+<a href="https://agnipathvayu.cdac.in/" target="_blank">Open ↗</a></div>
+
+</div>
+</div>
+
+<!-- OTHER SERVICES -->
+<div class="category">
+<h3>🌐 Other Important Online Services</h3>
+<div class="grid">
+
+<div class="service"><span class="emoji">🏦</span>
+<strong>PFMS Payment Status</strong>
+<a href="https://pfms.nic.in/" target="_blank">Open ↗</a></div>
+
+<div class="service"><span class="emoji">💳</span>
+<strong>Income Tax Portal</strong>
+<a href="https://www.incometax.gov.in/" target="_blank">Open ↗</a></div>
+
+<div class="service"><span class="emoji">📱</span>
+<strong>UMANG</strong>
+<a href="https://web.umang.gov.in/" target="_blank">Open ↗</a></div>
+
+<div class="service"><span class="emoji">🏡</span>
+<strong>PM Awas Yojana</strong>
+<a href="https://pmaymis.gov.in/" target="_blank">Open ↗</a></div>
+
+<div class="service"><span class="emoji">🌾</span>
+<strong>PM Kisan</strong>
+<a href="https://pmkisan.gov.in/" target="_blank">Open ↗</a></div>
+
+<div class="service"><span class="emoji">📢</span>
+<strong>National Portal of India</strong>
+<a href="https://www.india.gov.in/" target="_blank">Open ↗</a></div>
+
+</div>
+</div>
+
+<div class="no-result" id="noResult">
+कोई सेवा नहीं मिली। दूसरा नाम लिखकर खोजें।
+</div>
+
+<div class="notice">
+<strong>⚠️ जरूरी सूचना:</strong><br>
+यह SHIVAM DIGITAL SEVA का निजी सहायता पोर्टल है, सरकारी वेबसाइट नहीं। सभी आवेदन, फीस, दस्तावेज और प्रमाण पत्र संबंधित आधिकारिक पोर्टल के नियमों के अनुसार होंगे। किसी भी अनजान व्यक्ति को अपना Aadhaar OTP, बैंक OTP या पासवर्ड न दें।
+</div>
+
+<div class="footer">
+<h3>🌐 SHIVAM DIGITAL SEVA</h3>
+<p>आपकी डिजिटल सेवा, आपकी सुविधा</p>
+<p>© 2026 SHIVAM DIGITAL SEVA</p>
+</div>
 
 <script>
-// Animated typing text
-const words = [
- "Student",
- "Computer Enthusiast",
- "Future Creator",
- "Digital Learner"
-];
-let wordIndex = 0;
-let charIndex = 0;
-let deleting = false;
+(function(){
+ const root=document.getElementById("cyber-cafe");
+ const search=root.querySelector("#serviceSearch");
+ const cards=root.querySelectorAll(".service");
+ const noResult=root.querySelector("#noResult");
 
-function typeEffect(){
- const el = document.getElementById("typing");
- const word = words[wordIndex];
+ search.addEventListener("input",function(){
+   let value=this.value.toLowerCase().trim();
+   let visible=0;
 
- el.textContent = word.substring(0,charIndex);
+   cards.forEach(function(card){
+     let match=card.innerText.toLowerCase().includes(value);
+     card.style.display=match?"flex":"none";
+     if(match) visible++;
+   });
 
- if(!deleting && charIndex < word.length){
-  charIndex++;
-  setTimeout(typeEffect,110);
- }else if(deleting && charIndex > 0){
-  charIndex--;
-  setTimeout(typeEffect,55);
- }else{
-  deleting = !deleting;
-  if(!deleting){
-   wordIndex = (wordIndex + 1) % words.length;
-  }
-  setTimeout(typeEffect,800);
- }
-}
-typeEffect();
+   root.querySelectorAll(".category").forEach(function(section){
+     let count=section.querySelectorAll(
+       ".service:not([style*='display: none'])"
+     ).length;
+     section.style.display=count?"block":"none";
+   });
 
-// Scroll reveal animation
-const observer = new IntersectionObserver(entries=>{
- entries.forEach(entry=>{
-  if(entry.isIntersecting){
-   entry.target.classList.add("show");
-  }
+   noResult.style.display=visible?"none":"block";
  });
-},{threshold:0.12});
-
-document.querySelectorAll(".reveal").forEach(el=>{
- observer.observe(el);
-});
+})();
 </script>
 
-</body>
-</html>
+</section>
+<!-- END SHIVAM DIGITAL SEVA -->
+ 
