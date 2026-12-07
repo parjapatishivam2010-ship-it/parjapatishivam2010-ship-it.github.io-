@@ -1,166 +1,78 @@
-<!DOCTYPE html>
-<html lang="hi">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Shivam Prajapati की personal website — About, Education, Social links, Quiz और Puzzle.">
-  <meta name="theme-color" content="#10152b">
-  <title>Shivam Prajapati | Personal Website</title>
-  <style>
-    :root{--bg:#0b1020;--panel:#151d36;--text:#f4f6ff;--muted:#b8c2df;--a:#7c9cff;--b:#b58cff;--line:#2a365b}
-    *{box-sizing:border-box} html{scroll-behavior:smooth}
-    body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(circle at top right,#26346b 0,#0b1020 42%);color:var(--text);line-height:1.6}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1050px,92%);margin:auto}
-    header{position:sticky;top:0;z-index:5;background:#0b1020eF;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
-    nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 0;flex-wrap:wrap}
-    .brand{font-weight:800;letter-spacing:.3px}.links{display:flex;gap:14px;flex-wrap:wrap;font-size:.9rem;color:var(--muted)}
-    .links a:hover{color:white}.hero{padding:65px 0 45px;display:grid;grid-template-columns:1.3fr .7fr;gap:28px;align-items:center}
-    .tag{display:inline-block;padding:6px 12px;border:1px solid #5267a5;border-radius:30px;color:#c9d5ff;font-size:.85rem}
-    h1{font-size:clamp(2.2rem,6vw,4.3rem);line-height:1.08;margin:16px 0}
-    .gradient{background:linear-gradient(90deg,#91b5ff,#d3a4ff);color:transparent;background-clip:text}
-    p{color:var(--muted)}.btn{display:inline-block;margin:8px 8px 0 0;padding:11px 17px;border-radius:12px;background:linear-gradient(110deg,var(--a),var(--b));color:#081027;font-weight:750;border:0;cursor:pointer}
-    .btn.secondary{background:#202b4d;color:white;border:1px solid #465887}
-    .photo-box{justify-self:center;width:min(260px,75vw);aspect-ratio:1;border-radius:28px;padding:7px;background:linear-gradient(135deg,#7c9cff,#c28dff);box-shadow:0 18px 55px #0008;animation:float 4s ease-in-out infinite}
-    .photo-box img{width:100%;height:100%;object-fit:cover;border-radius:23px;background:#202b4d}
-    section{padding:35px 0;scroll-margin-top:85px}.heading{font-size:1.8rem;margin:0 0 18px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-    .card{background:linear-gradient(145deg,#192342,#11182d);border:1px solid var(--line);padding:21px;border-radius:19px;box-shadow:0 12px 30px #0002}
-    .card h3{margin:0 0 8px}.chips{display:flex;gap:8px;flex-wrap:wrap}.chip{background:#25345d;color:#dce5ff;padding:6px 10px;border-radius:20px;font-size:.85rem}
-    .social a{display:inline-block;margin:5px 8px 5px 0;padding:10px 13px;border:1px solid #465887;border-radius:12px}
-    label{display:block;margin:10px 0 5px;color:var(--muted)}select,input{width:100%;padding:11px;border-radius:10px;border:1px solid #465887;background:#0c1429;color:white}
-    .answer{min-height:28px;color:#d4e0ff;font-weight:650}.puzzle-grid{display:grid;grid-template-columns:repeat(3,58px);gap:7px;margin:12px 0}
-    .tile{height:58px;border:1px solid #53689e;border-radius:10px;background:#25345d;color:white;font-size:1.2rem;cursor:pointer}
-    footer{text-align:center;padding:30px 0;color:var(--muted);border-top:1px solid var(--line);margin-top:30px}
-    .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}.reveal.show{opacity:1;transform:none}
-    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
-    @media(max-width:700px){.hero{grid-template-columns:1fr;text-align:center;padding-top:42px}.photo-box{grid-row:1}.grid{grid-template-columns:1fr}.links{gap:9px;font-size:.82rem}.heading{font-size:1.55rem}}
-  </style>
-</head>
-<body>
-<header><div class="wrap"><nav>
-  <div class="brand">✦ SHIVAM</div>
-  <div class="links">
-    <a href="#about">About</a><a href="#education">Education</a><a href="#social">Social</a><a href="#quiz">Quiz</a><a href="#puzzle">Puzzle</a><a href="#contact">Contact</a>
-  </div>
-</nav></div></header>
+<section id="digital-seva" class="reveal">
+<h2 class="heading">🌐 SHIVAM DIGITAL SEVA</h2>
+<p>बिहार और झारखंड की जरूरी ऑनलाइन सेवाएँ एक ही जगह।</p>
 
-<main class="wrap">
-  <div class="hero">
-    <div>
-      <span class="tag">Welcome to my personal website</span>
-      <h1>Hi, I'm <span class="gradient">Shivam Prajapati</span></h1>
-      <p>Student • Learner • Future Creator</p>
-      <p>यह मेरी personal website है। यहाँ आप मेरे बारे में जान सकते हैं और छोटे Quiz व Puzzle खेल सकते हैं।</p>
-      <a class="btn" href="#about">मेरे बारे में जानें</a>
-      <a class="btn secondary" href="#quiz">Quiz खेलें</a>
-    </div>
-    <div class="photo-box"><img src="profile.jpg" alt="Shivam की फोटो" onerror="this.style.display='none';this.parentElement.insertAdjacentHTML('beforeend','<div style=&quot;display:grid;place-items:center;height:100%;text-align:center;color:white&quot;>अपनी फोटो<br>profile.jpg नाम से जोड़ें</div>')"></div>
-  </div>
+<div class="grid">
 
-  <section id="about" class="reveal">
-    <h2 class="heading">🙋 About Me</h2>
-    <div class="card"><h3>नमस्ते! मैं शिवम हूँ।</h3>
-      <p>मैं एक विद्यार्थी हूँ और नई चीजें सीखना, कंप्यूटर तथा technology के बारे में जानना पसंद करता हूँ। मेरा लक्ष्य लगातार सीखना और आगे बढ़ना है।</p>
-      <div class="chips"><span class="chip">Student</span><span class="chip">Class 12 (अपडेट करें)</span><span class="chip">ADCA</span><span class="chip">Learning</span></div>
-    </div>
-  </section>
+<div class="card">
+<h3>🎓 Student Zone</h3>
+<a class="btn" href="https://biharboardonline.com/" target="_blank">Bihar Board</a>
+<a class="btn" href="https://results.biharboardonline.com/" target="_blank">Bihar Result</a>
+<a class="btn" href="https://medhasoft.bihar.gov.in/" target="_blank">Medhasoft Scholarship</a>
+<a class="btn" href="https://scholarships.gov.in/" target="_blank">NSP Scholarship</a>
+<a class="btn" href="https://www.nta.ac.in/" target="_blank">NTA Entrance Exams</a>
+</div>
 
-  <section id="education" class="reveal">
-    <h2 class="heading">🎓 Education</h2>
-    <div class="grid">
-      <div class="card"><h3>School Education</h3><p>10th Pass • अभी Class 12 की पढ़ाई के लिए तैयार/अध्ययनरत</p></div>
-      <div class="card"><h3>Computer Course</h3><p>ADCA (Advanced Diploma in Computer Applications)</p></div>
-    </div>
-  </section>
+<div class="card">
+<h3>🏛️ Bihar Government</h3>
+<a class="btn" href="https://serviceonline.bihar.gov.in/" target="_blank">Bihar RTPS</a>
+<a class="btn" href="https://bihar.gov.in/" target="_blank">Bihar Government</a>
+<a class="btn" href="https://medhasoft.bihar.gov.in/" target="_blank">Bihar Student Services</a>
+</div>
 
-  <section id="social" class="reveal">
-    <h2 class="heading">🌐 Connect with Me</h2>
-    <div class="card social">
-      <a href="https://www.instagram.com/parjapati_ji_121/" target="_blank" rel="noopener">Instagram ↗</a>
-      <a href="https://www.youtube.com/@parjapatishivam143" target="_blank" rel="noopener">YouTube ↗</a>
-    </div>
-  </section>
+<div class="card">
+<h3>🏛️ Jharkhand Government</h3>
+<a class="btn" href="https://jharsewa.jharkhand.gov.in/" target="_blank">Jharsewa</a>
+<a class="btn" href="https://www.jharkhand.gov.in/" target="_blank">Jharkhand Government</a>
+</div>
 
-  <section id="quiz" class="reveal">
-    <h2 class="heading">🧠 Mini Quiz</h2>
-    <div class="card">
-      <h3 id="question">भारत की राजधानी क्या है?</h3>
-      <div id="quizOptions" class="grid">
-        <button class="btn secondary" onclick="checkAnswer(0)">मुंबई</button>
-        <button class="btn secondary" onclick="checkAnswer(1)">नई दिल्ली</button>
-        <button class="btn secondary" onclick="checkAnswer(2)">पटना</button>
-        <button class="btn secondary" onclick="checkAnswer(3)">जयपुर</button>
-      </div>
-      <p class="answer" id="quizResult" aria-live="polite">एक उत्तर चुनें।</p>
-      <button class="btn" onclick="nextQuestion()">अगला सवाल</button>
-      <p id="score">स्कोर: 0</p>
-    </div>
-  </section>
+<div class="card">
+<h3>🪪 ID & Documents</h3>
+<a class="btn" href="https://uidai.gov.in/" target="_blank">Aadhaar Services</a>
+<a class="btn" href="https://www.onlineservices.nsdl.com/paam/endUserRegisterContact.html" target="_blank">PAN Services</a>
+<a class="btn" href="https://voters.eci.gov.in/" target="_blank">Voter ID</a>
+<a class="btn" href="https://www.digilocker.gov.in/" target="_blank">DigiLocker</a>
+<a class="btn" href="https://www.passportindia.gov.in/" target="_blank">Passport Seva</a>
+<a class="btn" href="https://parivahan.gov.in/" target="_blank">Driving Licence</a>
+</div>
 
-  <section id="puzzle" class="reveal">
-    <h2 class="heading">🧩 Number Puzzle</h2>
-    <div class="card">
-      <p>1 से 8 तक नंबर को सही क्रम में लगाएँ। खाली जगह को खिसकाकर puzzle पूरा करें।</p>
-      <div class="puzzle-grid" id="puzzleGrid"></div>
-      <p class="answer" id="puzzleMessage" aria-live="polite">शुभकामनाएँ!</p>
-      <button class="btn secondary" onclick="shufflePuzzle()">फिर से शुरू करें</button>
-    </div>
-  </section>
+<div class="card">
+<h3>💰 Government Schemes</h3>
+<a class="btn" href="https://pmkisan.gov.in/" target="_blank">PM Kisan</a>
+<a class="btn" href="https://beneficiary.nha.gov.in/" target="_blank">Ayushman Bharat</a>
+<a class="btn" href="https://eshram.gov.in/" target="_blank">E-Shram Card</a>
+<a class="btn" href="https://www.epfindia.gov.in/" target="_blank">EPFO / PF</a>
+</div>
 
-  <section id="contact" class="reveal">
-    <h2 class="heading">✉️ Contact</h2>
-    <div class="card">
-      <p>मुझसे संपर्क करने के लिए नीचे दिए गए social media links पर message करें।</p>
-      <a class="btn" href="https://www.instagram.com/parjapati_ji_121/" target="_blank" rel="noopener">Instagram पर Message करें</a>
-      <a class="btn secondary" href="https://www.youtube.com/@parjapatishivam143" target="_blank" rel="noopener">YouTube Channel</a>
-      <p style="font-size:.85rem">अपना phone number या email सार्वजनिक करने से पहले privacy का ध्यान रखें।</p>
-    </div>
-  </section>
-</main>
-<footer>© <span id="year"></span> Shivam Prajapati • Made with ❤️</footer>
+<div class="card">
+<h3>🖥️ Cyber Cafe Services</h3>
+<a class="btn" href="https://www.india.gov.in/" target="_blank">Government Forms</a>
+<a class="btn" href="https://www.umang.gov.in/" target="_blank">UMANG Services</a>
+<a class="btn" href="https://www.incometax.gov.in/" target="_blank">Income Tax / ITR</a>
+<a class="btn" href="https://www.ncs.gov.in/" target="_blank">Job Registration</a>
+<a class="btn" href="https://www.rrbapply.gov.in/" target="_blank">Railway Recruitment</a>
+</div>
 
-<script>
-  document.getElementById('year').textContent = new Date().getFullYear();
-  const quiz = [
-    {q:'भारत की राजधानी क्या है?',o:['मुंबई','नई दिल्ली','पटना','जयपुर'],a:1},
-    {q:'HTML का पूरा नाम क्या है?',o:['HyperText Markup Language','HighText Machine Language','Hyper Tool Multi Language','Home Text Markup Language'],a:0},
-    {q:'कंप्यूटर का दिमाग किसे कहते हैं?',o:['Monitor','Keyboard','CPU','Mouse'],a:2},
-    {q:'2 × 8 कितना होता है?',o:['12','14','16','18'],a:2},
-    {q:'वेबसाइट खोलने के लिए सामान्यतः किसका उपयोग करते हैं?',o:['Browser','Calculator','Paint','Notepad'],a:0}
-  ];
-  let qi=0,score=0,answered=false;
-  function renderQuiz(){
-    const q=quiz[qi];document.getElementById('question').textContent=q.q;
-    document.getElementById('quizOptions').innerHTML=q.o.map((v,i)=>`<button class="btn secondary" onclick="checkAnswer(${i})">${v}</button>`).join('');
-    document.getElementById('quizResult').textContent='एक उत्तर चुनें।';answered=false;
-    document.getElementById('score').textContent='स्कोर: '+score+' / '+quiz.length;
-  }
-  function checkAnswer(i){
-    if(answered)return;answered=true;
-    if(i===quiz[qi].a){score++;document.getElementById('quizResult').textContent='🎉 सही जवाब!';}
-    else document.getElementById('quizResult').textContent='अभी सही नहीं। सही जवाब: '+quiz[qi].o[quiz[qi].a];
-    document.getElementById('score').textContent='स्कोर: '+score+' / '+quiz.length;
-  }
-  function nextQuestion(){qi=(qi+1)%quiz.length;if(qi===0)score=0;renderQuiz()}
-  const goal=[1,2,3,4,5,6,7,8,0];let tiles=[];
-  function shufflePuzzle(){
-    tiles=[...goal];
-    do{for(let i=tiles.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[tiles[i],tiles[j]]=[tiles[j],tiles[i]]}}while(!solvable(tiles)||tiles.every((v,i)=>v===goal[i]));
-    drawPuzzle();document.getElementById('puzzleMessage').textContent='खाली जगह के पास वाला नंबर दबाएँ।';
-  }
-  function solvable(a){let inv=0;for(let i=0;i<8;i++)for(let j=i+1;j<9;j++)if(a[i]&&a[j]&&a[i]>a[j])inv++;return inv%2===0}
-  function drawPuzzle(){
-    document.getElementById('puzzleGrid').innerHTML=tiles.map((v,i)=>`<button class="tile" aria-label="${v||'खाली जगह'}" onclick="moveTile(${i})">${v||''}</button>`).join('');
-  }
-  function moveTile(i){
-    const z=tiles.indexOf(0),r=Math.floor(i/3),c=i%3,zr=Math.floor(z/3),zc=z%3;
-    if(Math.abs(r-zr)+Math.abs(c-zc)!==1)return;
-    [tiles[i],tiles[z]]=[tiles[z],tiles[i]];drawPuzzle();
-    if(tiles.every((v,k)=>v===goal[k]))document.getElementById('puzzleMessage').textContent='🏆 शानदार! आपने puzzle पूरा कर लिया।';
-  }
-  const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.12});
-  document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
-  renderQuiz();shufflePuzzle();
-</script>
-</body>
-</html>
+<div class="card">
+<h3>⚡ Bill & Other Services</h3>
+<a class="btn" href="https://www.bharatbillpay.com/" target="_blank">Bill Payment</a>
+<a class="btn" href="https://www.irctc.co.in/" target="_blank">Train Ticket</a>
+<a class="btn" href="https://www.indianrail.gov.in/" target="_blank">Train Information</a>
+<a class="btn" href="https://www.indiapost.gov.in/" target="_blank">Post Office</a>
+</div>
 
+<div class="card">
+<h3>📄 Useful Tools</h3>
+<a class="btn" href="https://www.ilovepdf.com/" target="_blank">PDF Tools</a>
+<a class="btn" href="https://www.photopea.com/" target="_blank">Photo Editing</a>
+<a class="btn" href="https://www.canva.com/" target="_blank">Design & Resume</a>
+</div>
+
+</div>
+
+<p style="font-size:13px">
+ध्यान दें: ये बाहरी वेबसाइटों के लिंक हैं। कुछ सेवाओं के लिए CSC ID,
+लॉगिन या अधिकृत अनुमति जरूरी हो सकती है। आवेदन करने से पहले पोर्टल
+की आधिकारिकता और नियम जाँचें।
+</p>
+</section>
